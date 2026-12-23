@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>STARMEET — Book the World's Most Recognised Celebrities | USA</title>
+<meta name="description" content="STARMEET is a premium international celebrity booking platform. Meet your favourite celebrities — Johnny Depp, Taylor Swift, Matt Rife and more. Book in-person and virtual experiences across the USA." />
+<meta name="keywords" content="celebrity meet and greet USA, book a celebrity, celebrity booking agency, Johnny Depp meet and greet, Taylor Swift experience, Matt Rife, celebrity virtual meet and greet, country music meet and greet, celebrity private appearances, celebrity birthday appearances, celebrity corporate appearances, celebrity video messages" />
+<meta property="og:title" content="STARMEET — The Stars You Love. The Moments You'll Never Forget." />
+<meta property="og:description" content="Book exclusive celebrity experiences across the USA. In-person, virtual, corporate and private events." />
+<meta property="og:type" content="website" />
+<link rel="canonical" href="https://starmeet.example.com/" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" />
+<link rel="preconnect" href="https://image.tmdb.org" />
+<link rel="preconnect" href="https://upload.wikimedia.org" />
+<link rel="preload" as="image" href="https://image.tmdb.org/t/p/w600_and_h900_face/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg" fetchpriority="high" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/playfair-display@5.0.19/index.css" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.0.18/index.css" />
+<style>
+  :root{
+    --black:#0A0A0A;
+    --black-2:#111111;
+    --card:#141414;
+    --charcoal:#1A1A1A;
+    --charcoal-2:#2A2A2A;
+    --gold:#D4AF6A;
+    --gold-deep:#C9A227;
+    --gold-light:#E8D8A6;
+    --silver:#C0C0C0;
+    --white:#FFFFFF;
+    --danger:#E57373;
+    --success:#8BC48A;
+    --radius:14px;
+    --gold-grad:linear-gradient(135deg,#E8D8A6 0%,#D4AF6A 45%,#C9A227 100%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    background:var(--black);
+    color:var(--white);
+    line-height:1.6;
+    overflow-x:hidden;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:600;letter-spacing:.3px}
+  a{color:var(--gold);text-decoration:none;transition:color .15s ease}
+  a:hover{color:var(--gold-light)}
+  img{max-width:100%;display:block}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+  .container{max-width:1280px;margin:0 auto;padding:0 24px}
+  .gold-text{
+    background:var(--gold-grad);
+    -webkit-background-clip:text;
+    background-clip:text;
+    -webkit-text-fill-color:transparent;
+    color:transparent;
+  }
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    padding:14px 28px;border-radius:999px;font-weight:600;font-size:15px;
+    transition:transform .15s ease,box-shadow .15s ease;
+    cursor:pointer;white-space:nowrap;
+    will-change:transform;
+  }
+  .btn-gold{
+    background:var(--gold-grad);color:#1a1208;
+    box-shadow:0 6px 24px rgba(212,175,106,.25);
+  }
+  .btn-gold:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(212,175,106,.4);color:#0a0704}
+  .btn-outline{
+    border:1px solid var(--gold);color:var(--gold);background:transparent;
+  }
+  .btn-outline:hover{background:rgba(212,175,106,.08);color:var(--gold-light)}
+  .btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+  .section{padding:100px 0;position:relative;contain:layout style paint}
+  .section-title{font-size:clamp(28px,4vw,44px);text-align:center;margin-bottom:16px}
+  .section-sub{text-align:center;color:var(--silver);max-width:680px;margin:0 auto 56px;font-size:17px}
+  .divider{width:60px;height:2px;background:var(--gold-grad);margin:20px auto 40px}
+
+  .nav{
+    position:fixed;top:0;left:0;right:0;z-index:1000;
+    background:rgba(10,10,10,.95);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border-bottom:1px solid rgba(212,175,106,.18);
+    will-change:transform;
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;padding:16px 24px;max-width:1400px;margin:0 auto;gap:24px}
+  .logo{display:flex;align-items:center;gap:10px;font-family:'Playfair Display',serif;font-size:24px;font-weight:700;letter-spacing:2px}
+  .logo-mark{
+    width:38px;height:38px;border-radius:50%;
+    background:var(--gold-grad);
+    display:grid;place-items:center;color:#1a1208;font-weight:800;font-size:18px;
+    box-shadow:0 0 20px rgba(212,175,106,.4);
+  }
+  .logo-text span{background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .nav-links{display:flex;align-items:center;gap:28px;list-style:none}
+  .nav-links a{color:var(--white);font-size:14px;font-weight:500;letter-spacing:.5px;position:relative;padding:6px 0}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .2s ease}
+  .nav-links a:hover,.nav-links a.active{color:var(--gold)}
+  .nav-links a:hover::after,.nav-links a.active::after{width:100%}
+  .nav-right{display:flex;align-items:center;gap:16px}
+  .nav-search{
+    width:38px;height:38px;border-radius:50%;border:1px solid rgba(212,175,106,.3);
+    display:grid;place-items:center;color:var(--gold);transition:background .15s ease;
+  }
+  .nav-search:hover{background:rgba(212,175,106,.1);border-color:var(--gold)}
+  .nav-cta{padding:10px 22px;font-size:13px}
+  .hamburger{display:none;width:40px;height:40px;flex-direction:column;justify-content:center;align-items:center;gap:5px}
+  .hamburger span{width:22px;height:2px;background:var(--gold);transition:transform .2s ease,opacity .2s ease}
+  .hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+  .hamburger.open span:nth-child(2){opacity:0}
+  .hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+  .mobile-drawer{
+    position:fixed;top:0;right:-100%;width:min(360px,85vw);height:100vh;
+    background:var(--black-2);z-index:1100;padding:80px 32px 32px;
+    transition:right .25s cubic-bezier(.4,0,.2,1);
+    border-left:1px solid rgba(212,175,106,.2);
+    overflow-y:auto;
+    will-change:transform;
+  }
+  .mobile-drawer.open{right:0}
+  .mobile-drawer a{display:block;padding:16px 0;color:var(--white);font-size:17px;border-bottom:1px solid rgba(255,255,255,.05)}
+  .mobile-drawer a:hover{color:var(--gold)}
+  .drawer-close{position:absolute;top:20px;right:20px;width:40px;height:40px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center}
+  .drawer-overlay{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:1050;opacity:0;pointer-events:none;transition:opacity .2s ease}
+  .drawer-overlay.open{opacity:1;pointer-events:auto}
+
+  .hero{
+    min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;
+    padding:140px 24px 80px;position:relative;overflow:hidden;
+    background:
+      radial-gradient(ellipse at top,rgba(212,175,106,.12),transparent 60%),
+      radial-gradient(ellipse at bottom,rgba(201,162,39,.08),transparent 60%),
+      linear-gradient(180deg,#0a0a0a 0%,#111111 100%);
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background-image:
+      radial-gradient(circle at 20% 30%,rgba(212,175,106,.08) 0%,transparent 40%),
+      radial-gradient(circle at 80% 70%,rgba(212,175,106,.06) 0%,transparent 40%);
+    pointer-events:none;
+  }
+  .hero-content{position:relative;z-index:2;max-width:900px}
+  .hero-eyebrow{
+    display:inline-block;padding:8px 20px;border:1px solid rgba(212,175,106,.4);
+    border-radius:999px;color:var(--gold);font-size:13px;letter-spacing:2px;text-transform:uppercase;
+    margin-bottom:28px;
+  }
+  .hero h1{font-size:clamp(36px,6vw,72px);line-height:1.1;margin-bottom:24px;font-weight:700}
+  .hero h1 .accent{font-style:italic}
+  .hero p{font-size:clamp(16px,2vw,19px);color:var(--silver);max-width:680px;margin:0 auto 40px}
+  .hero-ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+  .hero-stats{display:flex;gap:48px;justify-content:center;margin-top:64px;flex-wrap:wrap}
+  .stat{text-align:center}
+  .stat-num{font-family:'Playfair Display',serif;font-size:36px;background:var(--gold-grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .stat-label{font-size:12px;color:var(--silver);letter-spacing:2px;text-transform:uppercase;margin-top:4px}
+
+  .promo{
+    background:linear-gradient(135deg,rgba(212,175,106,.15),rgba(201,162,39,.08));
+    border-top:1px solid rgba(212,175,106,.3);
+    border-bottom:1px solid rgba(212,175,106,.3);
+    padding:24px;text-align:center;
+  }
+  .promo-inner{display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap}
+  .promo-badge{background:var(--gold-grad);color:#1a1208;padding:4px 12px;border-radius:4px;font-weight:700;font-size:12px;letter-spacing:1px}
+  .promo p{color:var(--white);font-size:15px}
+  .promo strong{color:var(--gold-light)}
+
+  .celeb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:28px}
+  .celeb-card{
+    background:var(--card);border:1px solid rgba(212,175,106,.15);border-radius:var(--radius);
+    overflow:hidden;transition:transform .2s ease,box-shadow .2s ease;cursor:pointer;position:relative;
+    will-change:transform;
+    contain:layout style paint;
+  }
+  .celeb-card:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:0 20px 50px rgba(212,175,106,.15)}
+  .celeb-img{
+    aspect-ratio:3/4;background:var(--charcoal);position:relative;overflow:hidden;
+    display:grid;place-items:center;
+  }
+  .celeb-img img{
+    width:100%;height:100%;object-fit:cover;
+    transition:transform .3s ease;
+    will-change:transform;
+  }
+  .celeb-card:hover .celeb-img img{transform:scale(1.05)}
+  .celeb-badge{
+    position:absolute;top:14px;right:14px;
+    background:rgba(10,10,10,.85);backdrop-filter:blur(8px);
+    padding:5px 10px;border-radius:999px;font-size:11px;
+    display:flex;align-items:center;gap:5px;color:var(--gold);
+    border:1px solid rgba(212,175,106,.3);
+    z-index:2;
+  }
+  .celeb-body{padding:22px}
+  .celeb-name{font-size:22px;margin-bottom:4px}
+  .celeb-cat{color:var(--gold);font-size:12px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:12px}
+  .celeb-country{color:var(--silver);font-size:13px;margin-bottom:14px;display:flex;align-items:center;gap:6px}
+  .celeb-price{font-size:14px;color:var(--gold-light);margin-bottom:16px}
+  .celeb-price small{color:var(--silver);font-size:11px;display:block;margin-top:4px}
+  .celeb-cta{width:100%;padding:12px;font-size:13px;letter-spacing:1px;text-transform:uppercase}
+
+  .cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:20px}
+  .cat-tile{
+    background:var(--card);border:1px solid rgba(212,175,106,.15);border-radius:var(--radius);
+    padding:32px 20px;text-align:center;transition:border-color .15s ease,transform .15s ease;cursor:pointer;
+  }
+  .cat-tile:hover{border-color:var(--gold);transform:translateY(-4px)}
+  .cat-tile.active{border-color:var(--gold);background:rgba(212,175,106,.08)}
+  .cat-icon{width:48px;height:48px;margin:0 auto 14px;color:var(--gold)}
+  .cat-tile h4{font-size:16px;margin-bottom:4px}
+  .cat-tile p{font-size:12px;color:var(--silver)}
+
+  .exp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+  .exp-card{
+    background:var(--card);border:1px solid rgba(212,175,106,.15);border-radius:var(--radius);
+    padding:28px;transition:border-color .15s ease;
+  }
+  .exp-card:hover{border-color:var(--gold)}
+  .exp-icon{width:44px;height:44px;color:var(--gold);margin-bottom:16px}
+  .exp-card h4{font-size:19px;margin-bottom:8px}
+  .exp-card p{color:var(--silver);font-size:14px;margin-bottom:14px}
+  .exp-price{color:var(--gold-light);font-weight:600;font-size:15px}
+
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;position:relative}
+  .step{text-align:center;padding:24px}
+  .step-num{
+    width:64px;height:64px;border-radius:50%;
+    background:var(--card);border:2px solid var(--gold);
+    display:grid;place-items:center;margin:0 auto 20px;
+    font-family:'Playfair Display',serif;font-size:26px;color:var(--gold);
+  }
+  .step h4{font-size:18px;margin-bottom:10px}
+  .step p{color:var(--silver);font-size:14px}
+
+  .why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px}
+  .why-card{padding:28px;background:var(--card);border:1px solid rgba(212,175,106,.12);border-radius:var(--radius)}
+  .why-card h4{color:var(--gold);font-size:18px;margin-bottom:10px}
+  .why-card p{color:var(--silver);font-size:14px}
+
+  .test-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:24px}
+  .test-card{background:var(--card);border:1px solid rgba(212,175,106,.15);border-radius:var(--radius);padding:32px}
+  .test-stars{color:var(--gold);margin-bottom:16px;font-size:16px;letter-spacing:2px}
+  .test-quote{font-style:italic;color:var(--white);margin-bottom:20px;line-height:1.7}
+  .test-author{display:flex;align-items:center;gap:12px}
+  .test-avatar{width:44px;height:44px;border-radius:50%;background:var(--gold-grad);display:grid;place-items:center;color:#1a1208;font-weight:700}
+  .test-name{font-weight:600}
+  .test-role{font-size:12px;color:var(--silver)}
+
+  .cta-band{
+    background:linear-gradient(135deg,rgba(212,175,106,.12),rgba(10,10,10,.9));
+    border:1px solid rgba(212,175,106,.3);
+    border-radius:var(--radius);padding:48px 32px;text-align:center;margin:40px 0;
+  }
+  .cta-band h3{font-size:clamp(24px,3vw,32px);margin-bottom:12px}
+  .cta-band p{color:var(--silver);margin-bottom:24px;max-width:600px;margin-left:auto;margin-right:auto}
+
+  .form-section{padding:100px 0;background:var(--black-2)}
+  .form-wrap{max-width:820px;margin:0 auto;background:var(--card);border:1px solid rgba(212,175,106,.2);border-radius:var(--radius);padding:40px}
+  .form-row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}
+  .form-group{display:flex;flex-direction:column;margin-bottom:18px}
+  .form-group label{font-size:13px;color:var(--gold-light);margin-bottom:8px;letter-spacing:.5px}
+  .form-group label .req{color:var(--gold)}
+  .form-control{
+    background:var(--black);border:1px solid rgba(212,175,106,.2);border-radius:8px;
+    padding:12px 14px;color:var(--white);font-size:14px;font-family:inherit;
+    transition:border-color .15s ease,box-shadow .15s ease;
+  }
+  .form-control:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(212,175,106,.15)}
+  .form-control.error{border-color:var(--danger)}
+  textarea.form-control{resize:vertical;min-height:100px}
+  .form-error{color:var(--danger);font-size:12px;margin-top:6px;display:none}
+  .form-error.show{display:block}
+  .form-note{font-size:12px;color:var(--silver);margin-top:6px;font-style:italic}
+  .price-panel{background:var(--charcoal);border:1px solid rgba(212,175,106,.2);border-radius:10px;padding:24px;margin:24px 0}
+  .price-row{display:flex;justify-content:space-between;padding:8px 0;font-size:14px}
+  .price-row.total{border-top:1px solid rgba(212,175,106,.3);margin-top:10px;padding-top:14px;font-size:18px;font-weight:700;color:var(--gold)}
+  .price-row.discount{color:var(--success)}
+  .form-status{padding:16px;border-radius:8px;margin-top:20px;display:none}
+  .form-status.success{display:block;background:rgba(139,196,138,.1);border:1px solid var(--success);color:var(--success)}
+  .form-status.error-status{display:block;background:rgba(229,115,115,.1);border:1px solid var(--danger);color:var(--danger)}
+  .honeypot{position:absolute;left:-9999px;opacity:0;pointer-events:none}
+  .btn-submit{width:100%;padding:16px;font-size:15px;margin-top:10px}
+  .btn-submit:disabled{opacity:.6;cursor:not-allowed}
+
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;max-width:1100px;margin:0 auto}
+  .contact-info{padding:40px;background:var(--card);border:1px solid rgba(212,175,106,.2);border-radius:var(--radius)}
+  .contact-info h3{font-size:24px;margin-bottom:20px}
+  .contact-item{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+  .contact-item:last-child{border-bottom:none}
+  .contact-icon{width:40px;height:40px;border-radius:50%;background:rgba(212,175,106,.1);color:var(--gold);display:grid;place-items:center;flex-shrink:0}
+  .contact-item h5{font-size:14px;margin-bottom:4px;color:var(--gold-light)}
+  .contact-item p{font-size:14px;color:var(--silver)}
+
+  footer{background:var(--black);border-top:1px solid rgba(212,175,106,.2);padding:60px 0 30px}
+  .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
+  .footer-col h5{color:var(--gold);font-size:14px;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px;font-family:'Inter',sans-serif;font-weight:600}
+  .footer-col a{display:block;color:var(--silver);font-size:14px;padding:6px 0}
+  .footer-col a:hover{color:var(--gold)}
+  .footer-about p{color:var(--silver);font-size:14px;margin:16px 0}
+  .footer-social{display:flex;gap:12px;margin-top:16px}
+  .footer-social a{width:38px;height:38px;border-radius:50%;border:1px solid rgba(212,175,106,.3);display:grid;place-items:center;color:var(--gold);padding:0}
+  .footer-social a:hover{background:rgba(212,175,106,.1)}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.05);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;font-size:13px;color:var(--silver)}
+
+  .modal{position:fixed;inset:0;z-index:2000;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;padding:20px;backdrop-filter:blur(8px)}
+  .modal.open{display:flex}
+  .modal-content{background:var(--card);border:1px solid rgba(212,175,106,.3);border-radius:var(--radius);max-width:720px;width:100%;max-height:90vh;overflow-y:auto;position:relative}
+  .modal-close{position:absolute;top:16px;right:16px;width:36px;height:36px;border-radius:50%;border:1px solid var(--gold);color:var(--gold);display:grid;place-items:center;z-index:5;background:var(--card)}
+  .modal-header{padding:32px 32px 0;border-bottom:none}
+  .modal-body{padding:24px 32px 32px}
+
+  .profile-hero{display:grid;grid-template-columns:1fr 1.5fr;gap:32px;margin-bottom:24px}
+  .profile-img{aspect-ratio:3/4;border-radius:var(--radius);overflow:hidden;border:2px solid var(--gold);background:var(--charcoal)}
+  .profile-img img{width:100%;height:100%;object-fit:cover}
+  .profile-info h2{font-size:32px;margin-bottom:8px}
+  .profile-meta{display:flex;gap:16px;flex-wrap:wrap;margin:12px 0;font-size:13px;color:var(--silver)}
+  .profile-meta span{display:flex;align-items:center;gap:6px}
+  .verified{color:var(--gold)}
+  .profile-bio{color:var(--silver);margin:16px 0;line-height:1.7}
+  .profile-exps{margin-top:20px}
+  .profile-exp{display:flex;justify-content:space-between;align-items:center;padding:14px;background:var(--charcoal);border:1px solid rgba(212,175,106,.12);border-radius:8px;margin-bottom:10px}
+  .profile-exp-info h5{font-size:15px;margin-bottom:2px}
+  .profile-exp-info p{font-size:12px;color:var(--silver)}
+  .profile-exp-price{color:var(--gold);font-weight:600;text-align:right}
+  .profile-exp-price small{display:block;color:var(--silver);font-weight:400;font-size:10px}
+
+  .admin-wrap{max-width:420px;margin:60px auto;padding:40px;background:var(--card);border:1px solid rgba(212,175,106,.2);border-radius:var(--radius)}
+  .admin-wrap h2{text-align:center;margin-bottom:8px}
+  .admin-wrap p{text-align:center;color:var(--silver);font-size:13px;margin-bottom:24px}
+
+  @media(max-width:960px){
+    .nav-links,.nav-cta{display:none}
+    .hamburger{display:flex}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .contact-grid{grid-template-columns:1fr}
+    .profile-hero{grid-template-columns:1fr}
+    .form-row{grid-template-columns:1fr}
+  }
+  @media(max-width:560px){
+    .section{padding:70px 0}
+    .hero{padding:120px 20px 60px}
+    .hero-stats{gap:24px}
+    .footer-grid{grid-template-columns:1fr}
+    .form-wrap{padding:24px}
+    .modal-header,.modal-body{padding-left:20px;padding-right:20px}
+  }
+
+  :focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+
+  ::-webkit-scrollbar{width:10px}
+  ::-webkit-scrollbar-track{background:var(--black)}
+  ::-webkit-scrollbar-thumb{background:var(--charcoal-2);border-radius:5px}
+  ::-webkit-scrollbar-thumb:hover{background:var(--gold-deep)}
+
+  .page{display:none}
+  .page.active{display:block}
+
+  .img-placeholder{
+    width:100%;height:100%;display:grid;place-items:center;
+    background:linear-gradient(135deg,#1a1a1a,#0a0a0a);
+    font-family:'Playfair Display',serif;font-size:72px;color:var(--gold);
+  }
+</style>
+</head>
+<body>
+
+<nav class="nav" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#home" class="logo" data-nav="home">
+      <span class="logo-mark">S</span>
+      <span class="logo-text">STAR<span>MEET</span></span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="#home" data-nav="home" class="active">Home</a></li>
+      <li><a href="#celebrities" data-nav="celebrities">Celebrities</a></li>
+      <li><a href="#categories" data-nav="categories">Categories</a></li>
+      <li><a href="#experiences" data-nav="experiences">Experiences</a></li>
+      <li><a href="#how" data-nav="how">How It Works</a></li>
+      <li><a href="#corporate" data-nav="corporate">Corporate</a></li>
+      <li><a href="#about" data-nav="about">About</a></li>
+      <li><a href="#contact" data-nav="contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="nav-search" aria-label="Search celebrities" onclick="openSearch()">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+      </button>
+      <a href="#booking" class="btn btn-gold nav-cta" data-nav="booking">Book an Experience</a>
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="drawer-overlay" onclick="toggleMenu()"></div>
+<aside class="mobile-drawer" aria-label="Mobile menu">
+  <button class="drawer-close" onclick="toggleMenu()" aria-label="Close menu">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+  </button>
+  <a href="#home" onclick="navTo('home')">Home</a>
+  <a href="#celebrities" onclick="navTo('celebrities')">Celebrities</a>
+  <a href="#categories" onclick="navTo('categories')">Categories</a>
+  <a href="#experiences" onclick="navTo('experiences')">Experiences</a>
+  <a href="#how" onclick="navTo('how')">How It Works</a>
+  <a href="#corporate" onclick="navTo('corporate')">Corporate & Private Events</a>
+  <a href="#about" onclick="navTo('about')">About</a>
+  <a href="#contact" onclick="navTo('contact')">Contact</a>
+  <a href="#artist-request" onclick="navTo('artist-request')">Request an Artist</a>
+  <a href="#booking" onclick="navTo('booking')" style="color:var(--gold);margin-top:16px;border-top:1px solid rgba(212,175,106,.3);padding-top:20px">Book an Experience →</a>
+</aside>
+
+<main id="page-home" class="page active">
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="hero-eyebrow">★ Premium Celebrity Booking · USA ★</span>
+      <h1>The Stars You Love.<br/><span class="accent gold-text">The Moments You'll Never Forget.</span></h1>
+      <p>Experience unforgettable moments with the world's most recognised entertainers, performers and personalities. Discover exclusive celebrity experiences and request your next extraordinary encounter.</p>
+      <div class="hero-ctas">
+        <a href="#celebrities" class="btn btn-gold" onclick="navTo('celebrities')">Explore Celebrities</a>
+        <a href="#booking" class="btn btn-outline" onclick="navTo('booking')">Book an Experience</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="stat-num">300+</div><div class="stat-label">Celebrity Network</div></div>
+        <div class="stat"><div class="stat-num">10+</div><div class="stat-label">Years Experience</div></div>
+        <div class="stat"><div class="stat-num">10</div><div class="stat-label">Launch Stars</div></div>
+        <div class="stat"><div class="stat-num">USA</div><div class="stat-label">Market Focus</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="promo">
+    <div class="promo-inner">
+      <span class="promo-badge">CHRISTMAS 2026</span>
+      <p><strong>Make This Christmas Unforgettable</strong> — Save 10% on the platform booking fee. Use code <strong>STARXMAS10</strong></p>
+    </div>
+  </div>
+
+  <section class="section" id="featured">
+    <div class="container">
+      <h2 class="section-title">Featured <span class="gold-text">Celebrities</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub">Meet our launch roster of ten world-class entertainers, available for exclusive in-person and virtual experiences across the USA.</p>
+      <div class="celeb-grid" id="featuredGrid"></div>
+      <div style="text-align:center;margin-top:48px">
+        <a href="#celebrities" class="btn btn-outline" onclick="navTo('celebrities')">View All Celebrities</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="categories-home" style="background:var(--black-2)">
+    <div class="container">
+      <h2 class="section-title">Browse by <span class="gold-text">Category</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub">Find the perfect entertainer for your event, from Hollywood actors to country music legends.</p>
+      <div class="cat-grid" id="catGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="experiences-home">
+    <div class="container">
+      <h2 class="section-title">Popular <span class="gold-text">Experiences</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub">Choose from a curated selection of exclusive celebrity experiences, tailored to your occasion.</p>
+      <div class="exp-grid" id="expGrid"></div>
+    </div>
+  </section>
+
+  <section class="section" id="how-home" style="background:var(--black-2)">
+    <div class="container">
+      <h2 class="section-title">How <span class="gold-text">Booking Works</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub">A simple, transparent process from request to confirmed booking.</p>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><h4>Choose Your Star</h4><p>Browse our roster and select the celebrity experience that's right for you.</p></div>
+        <div class="step"><div class="step-num">2</div><h4>Submit a Request</h4><p>Share your event details, preferred date and requirements via our secure form.</p></div>
+        <div class="step"><div class="step-num">3</div><h4>Availability Check</h4><p>Our team confirms availability with the celebrity or their representative.</p></div>
+        <div class="step"><div class="step-num">4</div><h4>Receive a Quote</h4><p>You'll get a final quotation and secure payment link once terms are approved.</p></div>
+        <div class="step"><div class="step-num">5</div><h4>Confirm & Pay</h4><p>Complete payment through our secure provider and receive your booking confirmation.</p></div>
+        <div class="step"><div class="step-num">6</div><h4>Enjoy the Moment</h4><p>Meet your star and create memories you'll treasure forever.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="why">
+    <div class="container">
+      <h2 class="section-title">Why Book with <span class="gold-text">STARMEET</span></h2>
+      <div class="divider"></div>
+      <div class="why-grid">
+        <div class="why-card"><h4>★ Verified Roster</h4><p>Every celebrity profile is verified and approved by our team, with direct representative relationships.</p></div>
+        <div class="why-card"><h4>★ 10+ Years in the Industry</h4><p>A decade of experience connecting fans, brands and organisations with world-class entertainers.</p></div>
+        <div class="why-card"><h4>★ Transparent Pricing</h4><p>Clear indicative pricing with no hidden fees. Final quotes confirmed before any payment.</p></div>
+        <div class="why-card"><h4>★ Secure Payments</h4><p>All payments processed through trusted, PCI-compliant providers — never on the website directly.</p></div>
+        <div class="why-card"><h4>★ Global Network</h4><p>Access to 300+ celebrities worldwide, with USA-focused launch roster and international reach.</p></div>
+        <div class="why-card"><h4>★ Dedicated Support</h4><p>A personal booking coordinator guides you from first enquiry through to the final moment.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--black-2)">
+    <div class="container">
+      <h2 class="section-title">What Our <span class="gold-text">Clients Say</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub">Genuine feedback from clients who have booked through STARMEET.</p>
+      <div class="test-grid">
+        <div class="test-card">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"The team handled everything with professionalism. The experience exceeded our expectations and our guests are still talking about it."</p>
+          <div class="test-author"><div class="test-avatar">E</div><div><div class="test-name">Event Director</div><div class="test-role">Corporate Client · Verified Booking</div></div></div>
+        </div>
+        <div class="test-card">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"A truly premium service from start to finish. Clear communication, transparent pricing and a flawless experience on the day."</p>
+          <div class="test-author"><div class="test-avatar">M</div><div><div class="test-name">Private Client</div><div class="test-role">Birthday Appearance · Verified Booking</div></div></div>
+        </div>
+        <div class="test-card">
+          <div class="test-stars">★★★★★</div>
+          <p class="test-quote">"STARMEET made what felt impossible completely straightforward. I'd recommend them to anyone looking for a genuine celebrity experience."</p>
+          <div class="test-author"><div class="test-avatar">J</div><div><div class="test-name">Fan Experience Client</div><div class="test-role">Virtual Meet & Greet · Verified Booking</div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="corporate-home">
+    <div class="container">
+      <div class="cta-band">
+        <h3>Corporate & <span class="gold-text">Private Events</span></h3>
+        <p>From brand activations and product launches to private dinners and milestone celebrations, our team delivers tailored celebrity appearances for organisations and individuals across the USA.</p>
+        <a href="#contact" class="btn btn-gold" onclick="navTo('contact')">Enquire Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band" style="background:linear-gradient(135deg,rgba(201,162,39,.18),rgba(10,10,10,.9))">
+        <h3>Can't Find Your <span class="gold-text">Favourite Celebrity?</span></h3>
+        <p>Tell us who you'd like to meet and we'll check availability across our 300+ celebrity network.</p>
+        <a href="#artist-request" class="btn btn-gold" onclick="navTo('artist-request')">Request an Artist</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--black-2);padding-top:40px">
+    <div class="container" style="text-align:center;max-width:800px">
+      <h2 class="section-title">Celebrity & Representative <span class="gold-text">Partnership</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub" style="margin-bottom:28px">Are you a celebrity, manager or authorised representative? Join our verified network and reach a global audience of fans, brands and event organisers.</p>
+      <a href="#contact" class="btn btn-outline" onclick="navTo('contact');setTimeout(()=>document.getElementById('repForm').scrollIntoView({behavior:'smooth'}),100)">Representative Enquiry</a>
+    </div>
+  </section>
+</main>
+
+<main id="page-celebrities" class="page">
+  <section class="section" style="padding-top:140px">
+    <div class="container">
+      <h2 class="section-title">Our <span class="gold-text">Celebrities</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub">Discover our launch roster of ten verified celebrities, available for exclusive experiences across the USA.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-bottom:32px">
+        <input type="search" id="celebSearch" placeholder="Search by name..." class="form-control" style="max-width:300px" oninput="renderCelebs()"/>
+        <select id="celebFilter" class="form-control" style="max-width:220px" onchange="renderCelebs()">
+          <option value="">All Categories</option>
+        </select>
+      </div>
+      <div class="celeb-grid" id="celebGrid"></div>
+      <div class="cta-band" style="margin-top:60px">
+        <h3>Can't Find Your <span class="gold-text">Favourite Celebrity?</span></h3>
+        <p>Tell us who you'd like to meet and we'll check availability across our 300+ celebrity network.</p>
+        <a href="#artist-request" class="btn btn-gold" onclick="navTo('artist-request')">Request an Artist</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="page-categories" class="page">
+  <section class="section" style="padding-top:140px">
+    <div class="container">
+      <h2 class="section-title">Browse <span class="gold-text">Categories</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub">Filter our celebrity roster by entertainment category.</p>
+      <div class="cat-grid" id="catPageGrid"></div>
+      <div style="text-align:center;margin-top:48px">
+        <a href="#celebrities" class="btn btn-outline" onclick="navTo('celebrities')">View All Celebrities</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="page-experiences" class="page">
+  <section class="section" style="padding-top:140px">
+    <div class="container">
+      <h2 class="section-title">Celebrity <span class="gold-text">Experiences</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub">Every experience is tailored, verified and coordinated by our team.</p>
+      <div class="exp-grid" id="expPageGrid"></div>
+    </div>
+  </section>
+</main>
+
+<main id="page-how" class="page">
+  <section class="section" style="padding-top:140px">
+    <div class="container">
+      <h2 class="section-title">How <span class="gold-text">Booking Works</span></h2>
+      <div class="divider"></div>
+      <div class="steps">
+        <div class="step"><div class="step-num">1</div><h4>Choose Your Star</h4><p>Browse our roster and select the celebrity experience that's right for you.</p></div>
+        <div class="step"><div class="step-num">2</div><h4>Submit a Request</h4><p>Share your event details, preferred date and requirements via our secure form.</p></div>
+        <div class="step"><div class="step-num">3</div><h4>Availability Check</h4><p>Our team confirms availability with the celebrity or their representative.</p></div>
+        <div class="step"><div class="step-num">4</div><h4>Receive a Quote</h4><p>You'll get a final quotation and secure payment link once terms are approved.</p></div>
+        <div class="step"><div class="step-num">5</div><h4>Confirm & Pay</h4><p>Complete payment through our secure provider and receive your booking confirmation.</p></div>
+        <div class="step"><div class="step-num">6</div><h4>Enjoy the Moment</h4><p>Meet your star and create memories you'll treasure forever.</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="page-corporate" class="page">
+  <section class="section" style="padding-top:140px">
+    <div class="container" style="max-width:900px">
+      <h2 class="section-title">Corporate & <span class="gold-text">Private Events</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub">From Fortune 500 brand activations to intimate private dinners, STARMEET delivers world-class celebrity appearances tailored to your organisation's needs.</p>
+      <div class="why-grid" style="margin-top:40px">
+        <div class="why-card"><h4>Brand Activations</h4><p>Launch products and campaigns with celebrity appearances that generate buzz and media coverage.</p></div>
+        <div class="why-card"><h4>Conferences & Galas</h4><p>Keynote appearances, hosting and VIP meet-and-greets for corporate events of any scale.</p></div>
+        <div class="why-card"><h4>Private Celebrations</h4><p>Birthday appearances, wedding surprises and milestone celebrations made unforgettable.</p></div>
+        <div class="why-card"><h4>Fan Events</h4><p>Ticketed fan experiences, signings and appearances coordinated end-to-end.</p></div>
+      </div>
+      <div style="text-align:center;margin-top:48px">
+        <a href="#contact" class="btn btn-gold" onclick="navTo('contact')">Request a Corporate Quote</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="page-about" class="page">
+  <section class="section" style="padding-top:140px">
+    <div class="container" style="max-width:900px">
+      <h2 class="section-title">About <span class="gold-text">STARMEET</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub">A premium international celebrity booking platform with more than a decade of industry experience and a network of over 300 celebrities worldwide.</p>
+      <div style="color:var(--silver);line-height:1.9;font-size:16px">
+        <p style="margin-bottom:18px">STARMEET was founded to bridge the gap between fans, brands and the world's most recognised entertainers. With over ten years of experience in the celebrity bookings industry, we have built trusted relationships with artists, representatives and agencies across music, film, television, comedy and sport.</p>
+        <p style="margin-bottom:18px">Our USA-focused launch roster features ten of the most in-demand names in entertainment. Each profile is verified, and every booking is coordinated personally by our team to ensure a seamless, professional experience from first enquiry to final moment.</p>
+        <p>We work with individuals, event organisers, brands and corporations to deliver experiences that are extraordinary, memorable and — above all — authentic.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="page-booking" class="page">
+  <section class="form-section" style="padding-top:140px">
+    <div class="container">
+      <h2 class="section-title">Request a <span class="gold-text">Booking</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub">Submit your booking request below. Our team will contact you with availability and a final quotation.</p>
+      <form class="form-wrap" id="bookingForm" action="https://formspree.io/f/xwlbwley" method="POST">
+        <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off"/>
+        <input type="hidden" name="_subject" id="bookingSubject" value="New STARMEET Celebrity Booking Request"/>
+        <input type="hidden" name="request_type" value="booking"/>
+        <input type="hidden" name="booking_reference" id="bookingRef"/>
+        <input type="hidden" name="submission_timestamp" id="bookingTimestamp"/>
+        <input type="hidden" name="estimated_total" id="bookingTotal"/>
+        <input type="hidden" name="base_price" id="bookingBase"/>
+        <input type="hidden" name="service_fee" id="bookingFee"/>
+        <input type="hidden" name="discount_amount" id="bookingDiscount"/>
+        <input type="hidden" name="currency" value="USD"/>
+
+        <h3 style="font-size:20px;margin-bottom:20px;color:var(--gold)">Customer Details</h3>
+        <div class="form-row">
+          <div class="form-group"><label>Full Name <span class="req">*</span></label><input type="text" name="customer_name" class="form-control" required/><div class="form-error">Please enter your full name.</div></div>
+          <div class="form-group"><label>Email <span class="req">*</span></label><input type="email" name="email" class="form-control" required/><div class="form-error">Please enter a valid email.</div></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Phone (with country code) <span class="req">*</span></label><input type="tel" name="customer_phone" class="form-control" placeholder="+1 555 000 0000" required/><div class="form-error">Please enter a valid phone number.</div></div>
+          <div class="form-group"><label>Country <span class="req">*</span></label><input type="text" name="customer_country" class="form-control" required/><div class="form-error">Required.</div></div>
+        </div>
+        <div class="form-group"><label>City <span class="req">*</span></label><input type="text" name="customer_city" class="form-control" required/><div class="form-error">Required.</div></div>
+
+        <h3 style="font-size:20px;margin:30px 0 20px;color:var(--gold)">Booking Details</h3>
+        <div class="form-row">
+          <div class="form-group"><label>Celebrity <span class="req">*</span></label>
+            <select name="celebrity_name" id="bookingCeleb" class="form-control" required onchange="updateBookingPricing()"></select>
+            <div class="form-error">Please select a celebrity.</div>
+          </div>
+          <div class="form-group"><label>Category</label><input type="text" name="celebrity_category" id="bookingCat" class="form-control" readonly/></div>
+        </div>
+        <div class="form-group"><label>Experience / Service <span class="req">*</span></label>
+          <select name="experience" id="bookingExp" class="form-control" required onchange="calcPrice()"></select>
+          <div class="form-error">Please select an experience.</div>
+        </div>
+        <div class="form-group"><label>Preferred Date <span class="req">*</span></label><input type="date" name="preferred_date" class="form-control" required/><div class="form-error">Required.</div></div>
+        <div class="form-row">
+          <div class="form-group"><label>Event Country</label><input type="text" name="event_country" class="form-control" value="USA"/></div>
+          <div class="form-group"><label>Venue / Location</label><input type="text" name="event_venue" class="form-control"/></div>
+        </div>
+        <div class="form-group"><label>Promo Code</label>
+          <div style="display:flex;gap:10px"><input type="text" name="promo_code" id="promoInput" class="form-control" placeholder="e.g. STARXMAS10" style="flex:1"/><button type="button" class="btn btn-outline" onclick="applyPromo()" style="padding:10px 20px">Apply</button></div>
+          <div class="form-note" id="promoNote"></div>
+        </div>
+        <div class="form-group"><label>Additional Requirements</label><textarea name="additional_requirements" class="form-control" placeholder="Tell us about your event, special requests, accessibility needs..."></textarea></div>
+
+        <div class="price-panel">
+          <h4 style="color:var(--gold);margin-bottom:14px;font-size:16px">Pricing Estimate (USD)</h4>
+          <div class="price-row"><span>Base Price</span><span id="priceBase">—</span></div>
+          <div class="price-row"><span>Platform / Service Fee (5%)</span><span id="priceFee">—</span></div>
+          <div class="price-row discount" id="priceDiscountRow" style="display:none"><span>Promo Discount</span><span id="priceDiscount">—</span></div>
+          <div class="price-row total"><span>Estimated Total</span><span id="priceTotal">—</span></div>
+        </div>
+
+        <p style="font-size:12px;color:var(--silver);margin-bottom:16px;line-height:1.7">By submitting this request you understand that this is <strong style="color:var(--gold-light)">not a confirmed booking</strong>. STARMEET will contact you by email to confirm availability, final pricing and payment terms before any payment is taken.</p>
+
+        <button type="submit" class="btn btn-gold btn-submit" id="bookingSubmit">Submit Booking Request</button>
+        <div class="form-status" id="bookingStatus"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<main id="page-artist-request" class="page">
+  <section class="form-section" style="padding-top:140px">
+    <div class="container">
+      <h2 class="section-title">Request an <span class="gold-text">Artist</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub">Looking for someone not listed? Tell us who you'd like to meet and we'll check availability across our 300+ celebrity network.</p>
+      <form class="form-wrap" id="artistForm" action="https://formspree.io/f/xwlbwley" method="POST">
+        <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off"/>
+        <input type="hidden" name="_subject" id="artistSubject" value="New STARMEET Artist Request"/>
+        <input type="hidden" name="request_type" value="artist_request"/>
+        <input type="hidden" name="submission_timestamp" id="artistTimestamp"/>
+
+        <div class="form-row">
+          <div class="form-group"><label>Full Name <span class="req">*</span></label><input type="text" name="customer_name" class="form-control" required/></div>
+          <div class="form-group"><label>Email <span class="req">*</span></label><input type="email" name="email" class="form-control" required/></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Phone (with country code)</label><input type="tel" name="customer_phone" class="form-control" placeholder="+1 555 000 0000"/></div>
+          <div class="form-group"><label>Country <span class="req">*</span></label><input type="text" name="customer_country" class="form-control" required/></div>
+        </div>
+        <div class="form-group"><label>City <span class="req">*</span></label><input type="text" name="customer_city" class="form-control" required/></div>
+        <div class="form-row">
+          <div class="form-group"><label>Artist / Celebrity Name Requested <span class="req">*</span></label><input type="text" name="requested_artist" id="reqArtist" class="form-control" required oninput="document.getElementById('artistSubject').value='New STARMEET Artist Request — '+this.value"/></div>
+          <div class="form-group"><label>Category</label>
+            <select name="requested_category" class="form-control">
+              <option value="">Select...</option><option>Music</option><option>Country Music</option><option>Actor / Actress</option><option>Comedian</option><option>Athlete</option><option>Influencer / TV Personality</option><option>Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label>Experience Type Wanted</label>
+            <select name="experience_type" class="form-control">
+              <option value="">Select...</option><option>Video Message</option><option>Virtual Meeting</option><option>In-Person Meet & Greet</option><option>Birthday</option><option>Wedding</option><option>Corporate</option><option>Private Dinner</option><option>Fan Event</option><option>Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Preferred Date / Date Range</label><input type="text" name="preferred_date" class="form-control" placeholder="e.g. March 2027"/></div>
+        </div>
+        <div class="form-group"><label>Budget Range (USD)</label>
+          <select name="budget_range" class="form-control">
+            <option value="">Select...</option><option>Under $500</option><option>$500 – $2,500</option><option>$2,500 – $10,000</option><option>$10,000+</option>
+          </select>
+        </div>
+        <div class="form-group"><label>Additional Details</label><textarea name="additional_details" class="form-control"></textarea></div>
+
+        <p style="font-size:12px;color:var(--silver);margin-bottom:16px;line-height:1.7;padding:14px;background:var(--charcoal);border-radius:8px;border-left:3px solid var(--gold)">This is a request, not a confirmed booking. We will contact you by email to confirm availability and pricing.</p>
+
+        <button type="submit" class="btn btn-gold btn-submit" id="artistSubmit">Submit Artist Request</button>
+        <div class="form-status" id="artistStatus"></div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<main id="page-contact" class="page">
+  <section class="section" style="padding-top:140px">
+    <div class="container">
+      <h2 class="section-title">Get in <span class="gold-text">Touch</span></h2>
+      <div class="divider"></div>
+      <p class="section-sub">Questions, partnerships, or a custom enquiry — our team is here to help.</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Contact <span class="gold-text">Information</span></h3>
+          <div class="contact-item">
+            <div class="contact-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-10 5L2 7"/></svg></div>
+            <div><h5>Email</h5><p><a href="mailto:starmeetceleb@gmail.com">starmeetceleb@gmail.com</a></p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 7-8 13-8 13s-8-6-8-13a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><h5>Market Focus</h5><p>USA · International bookings welcome</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
+            <div><h5>Response Time</h5><p>Typically within 1–2 business days</p></div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <div><h5>Verified Network</h5><p>300+ celebrities · 10+ years experience</p></div>
+          </div>
+          <div style="margin-top:24px">
+            <a href="#artist-request" class="btn btn-outline" style="width:100%" onclick="navTo('artist-request')">Request an Artist</a>
+          </div>
+        </div>
+        <form class="contact-info" id="contactForm" action="https://formspree.io/f/xwlbwley" method="POST" style="background:var(--card)">
+          <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off"/>
+          <input type="hidden" name="_subject" value="New STARMEET General Enquiry"/>
+          <input type="hidden" name="request_type" value="general_enquiry"/>
+          <h3 style="margin-bottom:20px">Send an <span class="gold-text">Enquiry</span></h3>
+          <div class="form-group"><label>Name <span class="req">*</span></label><input type="text" name="name" class="form-control" required/></div>
+          <div class="form-group"><label>Email <span class="req">*</span></label><input type="email" name="email" class="form-control" required/></div>
+          <div class="form-group"><label>Enquiry Type</label>
+            <select name="enquiry_type" class="form-control">
+              <option>General Question</option><option id="repForm">Representative / Partnership</option><option>Press / Media</option><option>Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Message <span class="req">*</span></label><textarea name="message" class="form-control" required></textarea></div>
+          <button type="submit" class="btn btn-gold btn-submit" id="contactSubmit">Send Enquiry</button>
+          <div class="form-status" id="contactStatus"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<main id="page-admin" class="page">
+  <section class="section" style="padding-top:140px">
+    <div class="container">
+      <div class="admin-wrap">
+        <h2>Administrator <span class="gold-text">Login</span></h2>
+        <p>Secure access to the STARMEET admin dashboard.</p>
+        <form id="adminForm" onsubmit="return handleAdminLogin(event)">
+          <div class="form-group"><label>Username</label><input type="text" name="username" class="form-control" required autocomplete="username"/></div>
+          <div class="form-group"><label>Password</label><input type="password" name="password" class="form-control" required autocomplete="current-password"/></div>
+          <button type="submit" class="btn btn-gold btn-submit">Sign In</button>
+          <div class="form-status" id="adminStatus"></div>
+          <p style="font-size:11px;color:var(--silver);margin-top:20px;text-align:center">Initial credentials must be changed on first login. Admin authentication is handled server-side — this demo simulates the flow.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="profileModal" role="dialog" aria-modal="true">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeProfile()" aria-label="Close">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-body" id="profileBody"></div>
+  </div>
+</div>
+
+<div class="modal" id="searchModal" role="dialog" aria-modal="true">
+  <div class="modal-content" style="max-width:560px">
+    <button class="modal-close" onclick="closeSearch()" aria-label="Close">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-body">
+      <h3 style="margin-bottom:20px">Search <span class="gold-text">Celebrities</span></h3>
+      <input type="search" id="globalSearch" class="form-control" placeholder="Search by name or category..." oninput="renderSearchResults()" autofocus/>
+      <div id="searchResults" style="margin-top:20px"></div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col footer-about">
+        <div class="logo"><span class="logo-mark">S</span><span class="logo-text">STAR<span>MEET</span></span></div>
+        <p>The premium international celebrity booking platform. Connecting fans, brands and organisations with the world's most recognised entertainers.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.5 2.9h-2.3v7A10 10 0 0 0 22 12z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4zM17.5 6.5h.01"/></svg></a>
+          <a href="#" aria-label="X"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.5 8.6L23 22h-6.8l-5.3-6.9L4.7 22H1.6l8-9.2L1 2h7l4.8 6.3z"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M23 7.5s-.2-1.5-.8-2.2c-.8-.9-1.7-.9-2.1-1C17.1 4 12 4 12 4s-5.1 0-8.1.3c-.4.1-1.3.1-2.1 1C1.2 6 1 7.5 1 7.5S.8 9.4.8 11.3v1.4c0 1.9.2 3.8.2 3.8s.2 1.5.8 2.2c.8.9 1.9.9 2.4 1 1.7.2 7.3.3 7.8.3 0 0 5.1 0 8.1-.3.4-.1 1.3-.1 2.1-1 .6-.7.8-2.2.8-2.2s.2-1.9.2-3.8v-1.4c0-1.9-.2-3.8-.2-3.8zM9.7 14.6V8.4l6.4 3.1-6.4 3.1z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h5>Explore</h5>
+        <a href="#home" onclick="navTo('home')">Home</a>
+        <a href="#celebrities" onclick="navTo('celebrities')">Celebrities</a>
+        <a href="#categories" onclick="navTo('categories')">Categories</a>
+        <a href="#experiences" onclick="navTo('experiences')">Experiences</a>
+        <a href="#how" onclick="navTo('how')">How It Works</a>
+      </div>
+      <div class="footer-col">
+        <h5>Quick Links</h5>
+        <a href="#corporate" onclick="navTo('corporate')">Corporate Events</a>
+        <a href="#artist-request" onclick="navTo('artist-request')">Request an Artist</a>
+        <a href="#about" onclick="navTo('about')">About Us</a>
+        <a href="#contact" onclick="navTo('contact')">Contact</a>
+        <a href="#admin" onclick="navTo('admin')">Admin</a>
+      </div>
+      <div class="footer-col">
+        <h5>Policies</h5>
+        <a href="#privacy" onclick="showLegal('Privacy Policy','Our privacy policy outlines how STARMEET collects, uses and protects your personal information. We are committed to handling your data responsibly and in compliance with applicable data protection laws.')">Privacy Policy</a>
+        <a href="#terms" onclick="showLegal('Terms and Conditions','These terms govern your use of the STARMEET platform. By submitting a booking request you agree to these terms. All bookings are subject to availability and final confirmation.')">Terms & Conditions</a>
+        <a href="#booking-policy" onclick="showLegal('Booking Policy','Submitting a booking request is not a confirmed booking. All bookings are confirmed only after availability check, final quote approval and verified payment.')">Booking Policy</a>
+        <a href="#refund" onclick="showLegal('Cancellation & Refund Policy','Cancellation and refund terms are provided in your final booking confirmation. Contact starmeetceleb@gmail.com for any cancellation enquiries.')">Cancellation & Refunds</a>
+        <a href="#faqs" onclick="showLegal('Frequently Asked Questions','Browse answers to common questions about booking, pricing, availability and the STARMEET process. For further enquiries, email starmeetceleb@gmail.com.')">FAQs</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2019 STARMEET. All rights reserved.</div>
+      <div>Contact: <a href="mailto:starmeetceleb@gmail.com">starmeetceleb@gmail.com</a></div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="legalModal" role="dialog" aria-modal="true">
+  <div class="modal-content" style="max-width:720px">
+    <button class="modal-close" onclick="document.getElementById('legalModal').classList.remove('open')" aria-label="Close">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-header"><h2 id="legalTitle" style="font-size:28px"></h2><div class="divider" style="margin:16px 0 0"></div></div>
+    <div class="modal-body"><p id="legalBody" style="color:var(--silver);line-height:1.8"></p></div>
+  </div>
+</div>
+
+<script>
+const UNIFIED_EXPERIENCES = [
+  {id:'vid',      name:'Personalised Video Message',          price:500},
+  {id:'virtual',  name:'Virtual One-on-One Meeting (15 min)', price:1500},
+  {id:'meet',     name:'Private In-Person Meet & Greet',      price:2500},
+  {id:'birthday', name:'Birthday Appearance',                 price:4000},
+  {id:'wedding',  name:'Wedding Appearance',                  price:5500},
+  {id:'corporate',name:'Corporate Appearance',                 price:7000},
+  {id:'dinner',   name:'Private Dinner',                      price:10000}
+];
+
+const CELEBRITIES = [
+  {
+    id:'johnny-depp',
+    name:'Johnny Depp',
+    category:'Actor / Film & TV',
+    country:'USA',
+    bio:'One of the most recognised and versatile actors of his generation, Johnny Depp has built an extraordinary career across film and television with iconic performances that have captivated audiences worldwide.',
+    image:{
+      src:'https://image.tmdb.org/t/p/w600_and_h900_face/k2xt6EUxQDwYRKIyI4IBdZxfs8n.jpg',
+      alt:'Johnny Depp — Actor',
+      fallback:'JD'
+    },
+    verified:true,
+    experiences:UNIFIED_EXPERIENCES
+  },
+  {
+    id:'matt-rife',
+    name:'Matt Rife',
+    category:'Comedian',
+    country:'USA',
+    bio:'One of the most in-demand stand-up comedians of his generation, Matt Rife commands arenas worldwide with his sharp wit, charismatic stage presence and massive 25–45 fan base.',
+    image:{
+      src:'https://akns-images.eonline.com/eol_images/Entire_Site/2023516/rs_1200x1200-230616164937-1200-matt-rife.ct.jpg?crop=1080%3A1080%3Bcenter%2Ctop&fit=around%7C1080%3A1080&output-quality=90',
+      alt:'Matt Rife — Comedian',
+      fallback:'MR'
+    },
+    verified:true,
+    experiences:UNIFIED_EXPERIENCES
+  },
+  {
+    id:'taylor-swift',
+    name:'Taylor Swift',
+    category:'Pop / International Music',
+    country:'USA',
+    bio:'A global cultural icon, Taylor Swift is one of the most successful and influential music artists of all time, with a massive worldwide fan base and a legacy of record-breaking albums and tours.',
+    image:{
+      src:'https://upload.wikimedia.org/wikipedia/commons/a/a4/Taylor_Swift_2019_by_Glenn_Francis_%28cropped_3x4%29.jpg',
+      alt:'Taylor Swift — Pop Artist',
+      fallback:'TS'
+    },
+    verified:true,
+    experiences:UNIFIED_EXPERIENCES
+  },
+  {
+    id:'kevin-costner',
+    name:'Kevin Costner',
+    category:'Actor / Film & TV',
+    country:'USA',
+    bio:'An Academy Award-winning actor, director and producer, Kevin Costner has delivered some of cinema\'s most memorable performances across a four-decade career, with a mature 45+ fan base.',
+    image:{
+      src:'https://www.hola.com/horizon/square/9e4c33e6fe9b-kevin.jpg',
+      alt:'Kevin Costner — Actor',
+      fallback:'KC'
+    },
+    verified:true,
+    experiences:UNIFIED_EXPERIENCES
+  },
+  {
+    id:'reba-mcentire',
+    name:'Reba McEntire',
+    category:'Country Music',
+    country:'USA',
+    bio:'Known as the "Queen of Country", Reba McEntire is a legendary singer, actress and entertainer with a career spanning more than four decades and a devoted mature country fan base.',
+    image:{
+      src:'https://hips.hearstapps.com/hmg-prod/images/esq090125wil-001-68c8887b093b3.jpg?resize=1200%3A%2A',
+      alt:'Reba McEntire — Country Music',
+      fallback:'RM'
+    },
+    verified:true,
+    experiences:UNIFIED_EXPERIENCES
+  },
+  {
+    id:'tim-mcgraw',
+    name:'Tim McGraw',
+    category:'Country Music',
+    country:'USA',
+    bio:'One of country music\'s most beloved performers, Tim McGraw has sold over 80 million records worldwide and remains a top draw for private and corporate events across the USA.',
+    image:{
+      src:'https://www.caa.com/caaspeakers/partyHeadshot/tim-mcgraw.png',
+      alt:'Tim McGraw — Country Music',
+      fallback:'TM'
+    },
+    verified:true,
+    experiences:UNIFIED_EXPERIENCES
+  },
+  {
+    id:'adam-sandler',
+    name:'Adam Sandler',
+    category:'Actor / Comedian',
+    country:'USA',
+    bio:'A global comedy icon and beloved actor, Adam Sandler has built an extraordinary career across film, stand-up and streaming with a broad 35+ fan base that spans generations.',
+    image:{
+      src:'https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Adam_Sandler_at_Berlinale_2024.jpg/1200px-Adam_Sandler_at_Berlinale_2024.jpg',
+      alt:'Adam Sandler — Actor & Comedian',
+      fallback:'AS'
+    },
+    verified:true,
+    experiences:UNIFIED_EXPERIENCES
+  },
+  {
+    id:'john-travolta',
+    name:'John Travolta',
+    category:'Actor',
+    country:'USA',
+    bio:'An iconic actor whose career has spanned five decades, John Travolta is synonymous with some of cinema\'s most unforgettable performances and remains a major draw for private and corporate events.',
+    image:{
+      src:'https://prabook.com/web/show-photo.jpg?id=2677849',
+      alt:'John Travolta — Actor',
+      fallback:'JT'
+    },
+    verified:true,
+    experiences:UNIFIED_EXPERIENCES
+  },
+  {
+    id:'shania-twain',
+    name:'Shania Twain',
+    category:'Country / Pop Music',
+    country:'USA / Canada',
+    bio:'The best-selling female artist in country music history, Shania Twain is a global superstar whose crossover pop-country hits have made her one of the most recognised entertainers in the world.',
+    image:{
+      src:'https://is1-ssl.mzstatic.com/image/thumb/AMCArtistImages221/v4/f0/fc/c4/f0fcc4b4-dc60-6e7a-0400-c10f0697d6c2/ami-identity-5588c33d23e9666c42d11cb980599166-2025-11-06T15-55-54.504Z_cropped.png/486x486bb.png',
+      alt:'Shania Twain — Country/Pop',
+      fallback:'ST'
+    },
+    verified:true,
+    experiences:UNIFIED_EXPERIENCES
+  },
+  {
+    id:'blake-shelton',
+    name:'Blake Shelton',
+    category:'Country Music',
+    country:'USA',
+    bio:'A multi-award-winning country music star and television personality, Blake Shelton is one of the most recognisable and approachable names in country entertainment, with a devoted mature fan base.',
+    image:{
+      src:'https://media.allure.com/photos/5a0b2d98272a224e8a2b6c9a/1%3A1/w_842%2Ch_842%2Cc_limit/blake-shelton-sexiest-man-alive.jpg',
+      alt:'Blake Shelton — Country Music',
+      fallback:'BS'
+    },
+    verified:true,
+    experiences:UNIFIED_EXPERIENCES
+  }
+];
+
+const CATEGORIES = [
+  {name:'Music',icon:'music',count:3},
+  {name:'Country Music',icon:'guitar',count:4},
+  {name:'Actors / Actresses',icon:'film',count:4},
+  {name:'Comedians',icon:'mic',count:2},
+  {name:'TV Personalities',icon:'tv',count:1},
+  {name:'In-Person Events',icon:'users',count:10},
+  {name:'Virtual Experiences',icon:'video',count:10},
+  {name:'Corporate',icon:'briefcase',count:10}
+];
+
+const ICONS = {
+  music:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>',
+  guitar:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="15" r="5"/><path d="M16 7l3-3M9 15h.01M15 15h.01"/></svg>',
+  film:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="2.18"/><path d="M7 2v20M17 2v20M2 12h20M2 7h5M2 17h5M17 17h5M17 7h5"/></svg>',
+  mic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10a7 7 0 0 1-14 0M12 19v3"/></svg>',
+  tv:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="13" rx="2"/><path d="M8 3l4 4 4-4"/></svg>',
+  users:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
+  video:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>',
+  briefcase:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>',
+  user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>',
+  camera:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>',
+  gift:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>',
+  heart:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>',
+  utensils:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2M7 2v20M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3zm0 0v7"/></svg>',
+  star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>'
+};
+
+const EXP_ICON_MAP = {
+  vid:'video', virtual:'user', meet:'camera',
+  birthday:'gift', wedding:'heart', corporate:'briefcase', dinner:'utensils'
+};
+
+const EXP_DESC = {
+  vid:'A custom video message recorded by your chosen celebrity, delivered digitally.',
+  virtual:'A private 15-minute video call with your chosen celebrity.',
+  meet:'An exclusive in-person session including autograph and photo opportunities.',
+  birthday:'Make a birthday unforgettable with a personalised celebrity appearance.',
+  wedding:'A surprise celebrity appearance to make your wedding truly extraordinary.',
+  corporate:'Elevate your corporate event with a celebrity appearance, hosting or keynote.',
+  dinner:'An exclusive private dining experience with your chosen celebrity.'
+};
+
+function imgFallbackHTML(initials){
+  return `<div class="img-placeholder">${initials}</div>`;
+}
+function handleImgError(img, initials){
+  const parent = img.parentElement;
+  parent.innerHTML = imgFallbackHTML(initials);
+}
+
+function celebCard(c, index){
+  const minPrice = Math.min(...c.experiences.map(e=>e.price));
+  const initials = c.name.split(' ').map(n=>n[0]).join('');
+  const loadingAttr = index < 4 ? 'eager' : 'lazy';
+  const fetchPriority = index === 0 ? 'high' : 'auto';
+  return `<article class="celeb-card" onclick="openProfile('${c.id}')" tabindex="0" role="button" aria-label="View ${c.name}">
+    <div class="celeb-img">
+      <img src="${c.image.src}" alt="${c.image.alt}" loading="${loadingAttr}" fetchpriority="${fetchPriority}" decoding="async" width="300" height="400" onerror="handleImgError(this,'${initials}')"/>
+      <div class="celeb-badge"><svg width="12" height="12" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 16.8l-6.2 4.5 2.4-7.4L2 9.4h7.6z"/></svg> Verified</div>
+    </div>
+    <div class="celeb-body">
+      <h3 class="celeb-name">${c.name}</h3>
+      <div class="celeb-cat">${c.category}</div>
+      <div class="celeb-country"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 7-8 13-8 13s-8-6-8-13a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg> ${c.country}</div>
+      <div class="celeb-price">From $${minPrice.toLocaleString()}<small>Starting price</small></div>
+      <button class="btn btn-gold celeb-cta">Request Booking</button>
+    </div>
+  </article>`;
+}
+
+function renderFeatured(){
+  document.getElementById('featuredGrid').innerHTML = CELEBRITIES.map((c, i) => celebCard(c, i)).join('');
+}
+function renderCelebs(){
+  const q = (document.getElementById('celebSearch')?.value || '').toLowerCase();
+  const f = document.getElementById('celebFilter')?.value || '';
+  const list = CELEBRITIES.filter(c => (!q || c.name.toLowerCase().includes(q) || c.category.toLowerCase().includes(q)) && (!f || c.category === f));
+  document.getElementById('celebGrid').innerHTML = list.length ? list.map((c, i) => celebCard(c, i)).join('') : '<p style="text-align:center;color:var(--silver);grid-column:1/-1;padding:40px">No celebrities match your search.</p>';
+}
+function renderCategories(target='catGrid'){
+  const el = document.getElementById(target);
+  if(!el) return;
+  el.innerHTML = CATEGORIES.map(c => `
+    <div class="cat-tile" onclick="filterByCategory('${c.name}')">
+      <div class="cat-icon">${ICONS[c.icon] || ICONS.star}</div>
+      <h4>${c.name}</h4>
+      <p>${c.count}+ available</p>
+    </div>
+  `).join('');
+}
+function renderExperiences(target='expGrid'){
+  const el = document.getElementById(target);
+  if(!el) return;
+  el.innerHTML = UNIFIED_EXPERIENCES.map(e => `
+    <div class="exp-card">
+      <div class="exp-icon">${ICONS[EXP_ICON_MAP[e.id]] || ICONS.star}</div>
+      <h4>${e.name}</h4>
+      <p>${EXP_DESC[e.id] || ''}</p>
+      <div class="exp-price">From $${e.price.toLocaleString()}</div>
+    </div>
+  `).join('');
+}
+function populateFilter(){
+  const sel = document.getElementById('celebFilter');
+  if(!sel) return;
+  const cats = [...new Set(CELEBRITIES.map(c=>c.category))];
+  sel.innerHTML = '<option value="">All Categories</option>' + cats.map(c=>`<option>${c}</option>`).join('');
+}
+function populateBookingCeleb(){
+  const sel = document.getElementById('bookingCeleb');
+  if(!sel) return;
+  sel.innerHTML = '<option value="">Select a celebrity...</option>' + CELEBRITIES.map(c=>`<option value="${c.name}" data-cat="${c.category}">${c.name} — ${c.category}</option>`).join('');
+}
+
+function updateBookingPricing(){
+  const celebSelect = document.getElementById('bookingCeleb');
+  const expSelect = document.getElementById('bookingExp');
+  const catInput = document.getElementById('bookingCat');
+  
+  const selectedName = celebSelect.value;
+  const selectedOption = celebSelect.selectedOptions[0];
+  
+  if(selectedName && selectedOption){
+    const category = selectedOption.dataset.cat;
+    catInput.value = category;
+    
+    const celebrity = CELEBRITIES.find(c => c.name === selectedName);
+    if(celebrity && celebrity.experiences){
+      let optionsHTML = '<option value="">Select experience...</option>';
+      celebrity.experiences.forEach(exp => {
+        optionsHTML += `<option value="${exp.name}" data-price="${exp.price}">${exp.name} — $${exp.price.toLocaleString()}</option>`;
+      });
+      expSelect.innerHTML = optionsHTML;
+    }
+  } else {
+    catInput.value = '';
+    expSelect.innerHTML = '<option value="">Select experience...</option>';
+  }
+  
+  calcPrice();
+}
+
+function calcPrice(){
+  const expSelect = document.getElementById('bookingExp');
+  const selectedOption = expSelect.selectedOptions[0];
+  
+  if(!selectedOption || !selectedOption.dataset.price){
+    document.getElementById('priceBase').textContent = '—';
+    document.getElementById('priceFee').textContent = '—';
+    document.getElementById('priceTotal').textContent = '—';
+    document.getElementById('priceDiscountRow').style.display = 'none';
+    document.getElementById('bookingBase').value = '';
+    document.getElementById('bookingFee').value = '';
+    document.getElementById('bookingDiscount').value = '';
+    document.getElementById('bookingTotal').value = '';
+    return;
+  }
+  
+  const base = parseInt(selectedOption.dataset.price);
+  const fee = Math.round(base * 0.05);
+  const discount = window._promoApplied ? Math.round(fee * 0.10) : 0;
+  const total = base + fee - discount;
+  
+  document.getElementById('priceBase').textContent = `$${base.toLocaleString()}`;
+  document.getElementById('priceFee').textContent = `$${fee.toLocaleString()}`;
+  document.getElementById('priceTotal').textContent = `$${total.toLocaleString()}`;
+  
+  const discountRow = document.getElementById('priceDiscountRow');
+  if(discount > 0){
+    discountRow.style.display = 'flex';
+    document.getElementById('priceDiscount').textContent = `-$${discount.toLocaleString()}`;
+  } else {
+    discountRow.style.display = 'none';
+  }
+  
+  document.getElementById('bookingBase').value = base;
+  document.getElementById('bookingFee').value = fee;
+  document.getElementById('bookingDiscount').value = discount;
+  document.getElementById('bookingTotal').value = total;
+}
+
+function applyPromo(){
+  const code = document.getElementById('promoInput').value.trim().toUpperCase();
+  const note = document.getElementById('promoNote');
+  if(code === 'STARXMAS10'){
+    window._promoApplied = true;
+    note.textContent = '✓ Christmas promo applied — 10% off service fee.';
+    note.style.color = 'var(--success)';
+  } else if(code){
+    window._promoApplied = false;
+    note.textContent = '✗ Invalid promo code.';
+    note.style.color = 'var(--danger)';
+  }
+  calcPrice();
+}
+
+function openProfile(id){
+  const c = CELEBRITIES.find(x=>x.id===id);
+  if(!c) return;
+  const minPrice = Math.min(...c.experiences.map(e=>e.price));
+  const initials = c.name.split(' ').map(n=>n[0]).join('');
+  document.getElementById('profileBody').innerHTML = `
+    <div class="profile-hero">
+      <div class="profile-img"><img src="${c.image.src}" alt="${c.image.alt}" loading="lazy" decoding="async" onerror="handleImgError(this,'${initials}')"/></div>
+      <div class="profile-info">
+        <h2>${c.name}</h2>
+        <div class="profile-meta">
+          <span class="gold-text">${c.category}</span>
+          <span>📍 ${c.country}</span>
+          ${c.verified ? '<span class="verified">✓ Verified</span>' : ''}
+        </div>
+        <p class="profile-bio">${c.bio}</p>
+        <p style="color:var(--gold-light);font-size:15px">Experiences from <strong>$${minPrice.toLocaleString()}</strong></p>
+      </div>
+    </div>
+    <div class="profile-exps">
+      <h4 style="color:var(--gold);margin-bottom:14px">Available Experiences</h4>
+      ${c.experiences.map(e=>`
+        <div class="profile-exp">
+          <div class="profile-exp-info"><h5>${e.name}</h5><p>Starting price</p></div>
+          <div class="profile-exp-price">$${e.price.toLocaleString()}<small>USD</small></div>
+        </div>
+      `).join('')}
+    </div>
+    <div style="text-align:center;margin-top:28px">
+      <button class="btn btn-gold" onclick="startBooking('${c.name}')">Request Booking with ${c.name.split(' ')[0]}</button>
+    </div>
+  `;
+  document.getElementById('profileModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+function closeProfile(){document.getElementById('profileModal').classList.remove('open');document.body.style.overflow=''}
+function startBooking(name){
+  closeProfile();
+  navTo('booking');
+  setTimeout(()=>{
+    const sel = document.getElementById('bookingCeleb');
+    sel.value = name;
+    updateBookingPricing();
+  },100);
+}
+
+function openSearch(){document.getElementById('searchModal').classList.add('open');setTimeout(()=>document.getElementById('globalSearch').focus(),50);document.body.style.overflow='hidden'}
+function closeSearch(){document.getElementById('searchModal').classList.remove('open');document.body.style.overflow=''}
+function renderSearchResults(){
+  const q = document.getElementById('globalSearch').value.toLowerCase();
+  const list = CELEBRITIES.filter(c => !q || c.name.toLowerCase().includes(q) || c.category.toLowerCase().includes(q));
+  document.getElementById('searchResults').innerHTML = list.length ? list.map(c=>{
+    const initials = c.name.split(' ').map(n=>n[0]).join('');
+    return `
+    <div style="display:flex;align-items:center;gap:14px;padding:12px;border-bottom:1px solid rgba(255,255,255,.05);cursor:pointer" onclick="closeSearch();openProfile('${c.id}')">
+      <div style="width:48px;height:48px;border-radius:50%;overflow:hidden;border:1px solid var(--gold);flex-shrink:0"><img src="${c.image.src}" style="width:100%;height:100%;object-fit:cover" alt="${c.name}" loading="lazy" decoding="async" onerror="this.outerHTML='<div class=\\'img-placeholder\\' style=\\'font-size:16px\\'>${initials}</div>'"/></div>
+      <div><div style="font-weight:600">${c.name}</div><div style="font-size:12px;color:var(--silver)">${c.category} · ${c.country}</div></div>
+    </div>
+  `}).join('') : '<p style="color:var(--silver);text-align:center;padding:20px">No matches found.</p>';
+}
+
+function navTo(page){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  const el = document.getElementById('page-'+page);
+  if(el) el.classList.add('active');
+  document.querySelectorAll('.nav-links a').forEach(a=>a.classList.toggle('active', a.dataset.nav===page));
+  window.scrollTo({top:0,behavior:'instant'});
+  document.querySelector('.mobile-drawer').classList.remove('open');
+  document.querySelector('.drawer-overlay').classList.remove('open');
+  document.querySelector('.hamburger').classList.remove('open');
+  document.querySelector('.hamburger').setAttribute('aria-expanded','false');
+  document.body.style.overflow='';
+  history.replaceState(null,'','#'+page);
+}
+function toggleMenu(){
+  const d = document.querySelector('.mobile-drawer');
+  const o = document.querySelector('.drawer-overlay');
+  const h = document.querySelector('.hamburger');
+  const open = d.classList.toggle('open');
+  o.classList.toggle('open',open);
+  h.classList.toggle('open',open);
+  h.setAttribute('aria-expanded',open);
+  document.body.style.overflow = open ? 'hidden' : '';
+}
+function filterByCategory(cat){
+  navTo('celebrities');
+  setTimeout(()=>{
+    document.getElementById('celebFilter').value = cat;
+    renderCelebs();
+    document.getElementById('celebGrid').scrollIntoView({behavior:'smooth',block:'start'});
+  },50);
+}
+
+function genRef(){return 'SM-'+Date.now().toString(36).toUpperCase()+'-'+Math.random().toString(36).substr(2,4).toUpperCase()}
+
+function attachForm(formId, statusId, submitId, onSuccess){
+  const form = document.getElementById(formId);
+  const status = document.getElementById(statusId);
+  const btn = document.getElementById(submitId);
+  form.addEventListener('submit', async (e)=>{
+    e.preventDefault();
+    let valid = true;
+    form.querySelectorAll('[required]').forEach(inp=>{
+      const err = inp.parentElement.querySelector('.form-error');
+      if(!inp.value.trim() || (inp.type==='email' && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(inp.value))){
+        valid = false;
+        inp.classList.add('error');
+        if(err) err.classList.add('show');
+      } else {
+        inp.classList.remove('error');
+        if(err) err.classList.remove('show');
+      }
+    });
+    if(!valid) return;
+    btn.disabled = true;
+    const originalText = btn.dataset.originalText || btn.textContent;
+    btn.textContent = 'Submitting...';
+    status.className = 'form-status';
+    status.textContent = '';
+    try {
+      const data = new FormData(form);
+      const res = await fetch(form.action, {
+        method:'POST',
+        body: data,
+        headers:{'Accept':'application/json'}
+      });
+      if(res.ok){
+        status.className = 'form-status success';
+        status.innerHTML = onSuccess ? onSuccess() : '✓ Thank you. Your request has been received.';
+        form.reset();
+      } else {
+        throw new Error('Submission failed');
+      }
+    } catch(err){
+      status.className = 'form-status error-status';
+      status.textContent = '✗ Something went wrong. Please try again or email starmeetceleb@gmail.com directly.';
+    } finally {
+      btn.disabled = false;
+      btn.textContent = originalText;
+    }
+  });
+}
+
+function handleAdminLogin(e){
+  e.preventDefault();
+  const status = document.getElementById('adminStatus');
+  status.className = 'form-status error-status';
+  status.textContent = 'Admin authentication requires a secure server-side implementation. This demo interface does not process credentials. Please contact the development team for production deployment.';
+  return false;
+}
+
+function showLegal(title, body){
+  document.getElementById('legalTitle').textContent = title;
+  document.getElementById('legalBody').textContent = body;
+  document.getElementById('legalModal').classList.add('open');
+  document.body.style.overflow='hidden';
+}
+
+document.addEventListener('DOMContentLoaded',()=>{
+  renderFeatured();
+  renderCelebs();
+  renderCategories();
+  renderCategories('catPageGrid');
+  renderExperiences();
+  renderExperiences('expPageGrid');
+  populateFilter();
+  populateBookingCeleb();
+
+  const bRef = genRef();
+  document.getElementById('bookingRef').value = bRef;
+  document.getElementById('bookingTimestamp').value = new Date().toISOString();
+  document.getElementById('bookingSubmit').dataset.originalText = 'Submit Booking Request';
+  document.getElementById('bookingCeleb').addEventListener('change', updateBookingPricing);
+
+  attachForm('bookingForm','bookingStatus','bookingSubmit',()=>{
+    const ref = document.getElementById('bookingRef').value;
+    return `✓ <strong>Request received.</strong> Your booking reference is <strong>${ref}</strong>. We'll contact you within 1–2 business days with availability and final pricing.`;
+  });
+
+  document.getElementById('artistTimestamp').value = new Date().toISOString();
+  document.getElementById('artistSubmit').dataset.originalText = 'Submit Artist Request';
+  attachForm('artistForm','artistStatus','artistSubmit',()=>`✓ <strong>Artist request received.</strong> We'll check availability across our 300+ celebrity network and contact you by email.`);
+
+  document.getElementById('contactSubmit').dataset.originalText = 'Send Enquiry';
+  attachForm('contactForm','contactStatus','contactSubmit',()=>`✓ <strong>Thank you.</strong> Your enquiry has been received. We'll respond within 1–2 business days.`);
+
+  const hash = location.hash.replace('#','');
+  const pages = ['home','celebrities','categories','experiences','how','corporate','about','booking','artist-request','contact','admin'];
+  if(hash && pages.includes(hash)) navTo(hash);
+
+  document.addEventListener('keydown',(e)=>{
+    if(e.key==='Escape'){
+      closeProfile();closeSearch();
+      document.getElementById('legalModal').classList.remove('open');
+      if(!document.querySelector('.modal.open')) document.body.style.overflow='';
+    }
+  });
+
+  document.querySelectorAll('.modal').forEach(m=>{
+    m.addEventListener('click',(e)=>{if(e.target===m){m.classList.remove('open');document.body.style.overflow=''}});
+  });
+});
+</script>
+</body>
+</html>
